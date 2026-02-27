@@ -1,0 +1,26 @@
+[project]
+name = "forecasting-agent"
+version = "0.1.0"
+description = "AI-powered financial decision-making suite with multi-agent investment analysis, credit risk prediction, and EPS forecasting"
+authors = [{ name = "Adamay Mann" }]
+readme = "README.md"
+requires-python = ">=3.12.4"
+dependencies = [
+    "crewai",
+    "langchain",
+    "streamlit",
+    "langchain_nvidia_ai_endpoints",
+    "python-dotenv",
+    "pdfkit",
+    "unstructured",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "xgboost==2.0.3",
+    "openai",
+    "openpyxl",
+    "yfinance",
+    "embedchain",
+    "langchain-community",
+    "psutil"
+]
